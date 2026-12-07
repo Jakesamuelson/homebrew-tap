@@ -1,6 +1,6 @@
 cask "linger" do
-  version "1.5.0"
-  sha256 "66482bdc78ca026dad023b98569eeb7a0bbdd547756f0e2dc80cc6a0c591cc7e"
+  version "1.5.1"
+  sha256 "cb9ce211466a9eff3d773dd9a98f496a09d5a9b67204309ff36ae86338e0db00"
 
   url "https://lingermac.com/updates/Linger-#{version}.dmg"
   name "Linger"
